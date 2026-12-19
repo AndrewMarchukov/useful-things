@@ -45,7 +45,8 @@
   Графический интерфейс для тонкой настройки.  
 - [**CrapFixer**](https://github.com/builtbybel/CrapFixer)  
   Removes preinstalled Windows "junk".  
-  Удаление предустановленного "мусора".  
+  Удаление предустановленного "мусора".
+- [**optimizerDuck**](https://github.com/itsfatduck/optimizerDuck)
 
 ---
 
