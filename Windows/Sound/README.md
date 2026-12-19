@@ -28,6 +28,7 @@ Resources for headphone calibration to achieve neutral sound. Use the **GraphicE
 * **AutoEq Results:** https://github.com/jaakkopasanen/AutoEq/tree/master/results
 * **Pragmaticaudio:** https://www.pragmaticaudio.com/headphones/
 * **peqdb:**  https://peqdb.com/
+* **Trivium:** https://github.com/Speed17x/Trivium
 ---
 
 ## Microphone Noise Suppression / Шумоподавление микрофона
