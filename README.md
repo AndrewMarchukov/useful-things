@@ -61,4 +61,7 @@ Video guides and forum discussions regarding HPET, latency, and general tuning.
 ### Forum Discussions / Обсуждения на форумах
 * **TechPowerUp (HPET/bcdedit benchmarks):** https://www.techpowerup.com/forums/threads/revisiting-hpet-bcdedit-tweaks-what-are-your-timer-bench-results-and-settings.326187/page-5
 
+### Others / Другое:
+* **dlssg for RTX30 Series GPU:** https://github.com/sdli1995/dlssg_for_sm86/tree/main 
+
 ---
