@@ -65,6 +65,8 @@
 - [**GTweak**](https://github.com/Greedeks/GTweak)  
   Preconfigured optimizations for Windows 10/11.  
   Готовые настройки для максимальной производительности.  
+- [**InputLab**](https://github.com/moneks1106-code/InputLab)
+- [**ZeroHook**](https://github.com/GS-ZeroHook/ZeroHook)
 
 #### Unnecessary app
 
